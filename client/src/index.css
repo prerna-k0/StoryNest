@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #C4A494;
+  --color-cream: #FBF7F4;
+  --color-blush: #F4E6DD;
+  --color-espresso: #332E2A;
+  --color-muted: #766C65;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FBF7F4;
+  color: #332E2A;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #FBF7F4;
+  color: #332E2A;
+}
+
+.font-script {
+  font-family: "La Belle Aurore", "Caveat", cursive;
+}
+
+.font-hand {
+  font-family: "Caveat", cursive;
+}
+
+.font-serif-editorial {
+  font-family: "Lora", Georgia, serif;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.rich-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #3D3632;
+}
+
+.rich-text p {
+  margin-bottom: 16px;
+  color: #3D3632;
+}
+
+.rich-text h1 {
+  font-family: "Lora", Georgia, serif;
+  font-size: 32px;
+  font-weight: 600;
+  color: #2B2623 !important;
+  margin: 28px 0 16px;
+}
+
+.rich-text h2 {
+  font-family: "Lora", Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #2B2623 !important;
+  margin: 24px 0 12px;
+}
+
+.rich-text h3 {
+  font-family: "Lora", Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #3D3632 !important;
+  margin: 20px 0 10px;
+}
+
+.rich-text strong {
+  font-weight: 600;
+}
+
+.rich-text ol {
+  margin-left: 24px;
+  margin-bottom: 16px;
+  list-style-type: decimal;
+}
+
+.rich-text ul {
+  margin-left: 24px;
+  margin-bottom: 16px;
+  list-style-type: disc;
+}
+
+.rich-text li {
+  margin-bottom: 8px;
+}
+
+.rich-text a {
+  color: #8D6B58;
+  text-decoration: underline;
+}
